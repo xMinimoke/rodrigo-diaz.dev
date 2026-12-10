@@ -58,8 +58,10 @@
     overflow:hidden;padding:120px 0 clamp(48px,8vh,96px)}
   .hero .wrap{position:relative;z-index:2;width:100%}
   .hero h1{font-size:clamp(2.6rem,8.5vw,7rem);font-weight:800;letter-spacing:-.01em;max-width:11ch}
-  .hero .role{font-size:clamp(1.1rem,2.2vw,1.4rem);color:var(--steel);margin:1.2rem 0 0;max-width:40ch;font-stretch:100%}
-  .hero .role strong{color:var(--bone);font-weight:500}
+  .hero .tagline{font-size:clamp(1.35rem,2.6vw,1.9rem);font-stretch:110%;font-weight:600;color:var(--bone);margin:1.1rem 0 0;line-height:1.25}
+  .hero .role{font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.65;color:var(--steel);margin:.7rem 0 0;max-width:52ch}
+  .hero .avail{display:inline-flex;align-items:flex-start;gap:10px;margin:1.1rem 0 0;font-size:.98rem;color:var(--bone)}
+  .hero .avail::before{content:"";flex:none;margin-top:.5em;width:8px;height:8px;border-radius:50%;background:#5FBF7F;box-shadow:0 0 0 4px rgba(95,191,127,.18)}
   .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
   .btn{display:inline-block;padding:.75em 1.3em;border-radius:3px;text-decoration:none;font-weight:600}
   .btn.primary{background:var(--sodium);color:var(--slate)}
@@ -168,10 +170,12 @@
   <div class="hero" id="hero">
     <div class="wrap">
       <h1>Rodrigo Díaz Navarro</h1>
+      <p class="tagline"><span lang="en">Junior gameplay programmer</span><span lang="es">Programador de gameplay junior</span></p>
       <p class="role">
-        <span lang="en"><strong>Junior gameplay programmer</strong> specialising in Unreal Engine 5 and C++. I build enemy AI, player mechanics and save systems. Available to work remotely with studios across Europe.</span>
-        <span lang="es"><strong>Programador de gameplay junior</strong> especializado en Unreal Engine 5 y C++. Programo IA de enemigos, mecánicas del jugador y sistemas de guardado. Disponible en remoto para estudios de toda Europa.</span>
+        <span lang="en">Specialising in Unreal Engine 5 and C++. I build enemy AI, player mechanics and save systems.</span>
+        <span lang="es">Especializado en Unreal Engine 5 y C++. Programo IA de enemigos, mecánicas del jugador y sistemas de guardado.</span>
       </p>
+      <p class="avail"><span lang="en">Available to work remotely with studios across Europe</span><span lang="es">Disponible en remoto para estudios de toda Europa</span></p>
       <div class="cta">
         <a class="btn primary" href="#projects"><span lang="en">See my projects</span><span lang="es">Ver mis proyectos</span></a>
         <a class="btn ghost" lang="en" href="cv-rodrigo-diaz-navarro.pdf">Download CV</a>
